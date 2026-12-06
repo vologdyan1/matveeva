@@ -698,6 +698,13 @@ h3 {
   text-align: center;
 }
 
+.services__price {
+  margin: -0.5rem auto 1.5rem;
+  max-width: 35rem;
+  text-align: center;
+  line-height: 1.55;
+}
+
 .services .container {
   max-width: 1400px;
 }
