@@ -34,8 +34,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap"></noscript>
-  <link rel="preload" href="css/style.min.css" as="style">
-  <link rel="stylesheet" href="css/style.min.css">
+  <link rel="preload" href="css/style.min.css?v=portfolio-projects-1" as="style">
+  <link rel="stylesheet" href="css/style.min.css?v=portfolio-projects-1">
 
   <script type="application/ld+json">
   {
@@ -296,40 +296,68 @@
       <div class="container">
         <h2 id="portfolio-title" class="section__title">Последние проекты</h2>
 
-        <div class="portfolio-grid" role="list">
-          <article class="portfolio-card" role="listitem">
-            <figure class="portfolio-card__media">
-              <video class="portfolio-card__video portfolio-card__image" width="960" height="768" autoplay loop muted playsinline preload="metadata" poster="assets/project-01.webp">
-                <source src="assets/Adaptive_Living_Solutions_version_1.mp4" type="video/mp4">
-              </video>
-            </figure>
-            <div class="portfolio-card__body">
-              <p class="portfolio-card__description">3х комнатная квартира Квартал Мылзавод</p>
-              <a class="btn btn--primary portfolio-card__button" href="project-01.html">Подробнее</a>
-            </div>
-          </article>
-          <article class="portfolio-card" role="listitem">
-            <figure class="portfolio-card__media">
-              <video class="portfolio-card__video portfolio-card__image" width="954" height="768" autoplay loop muted playsinline preload="metadata" poster="assets/project-02.webp">
-                <source src="assets/Generisanje_animiranog_videa.mp4" type="video/mp4">
-              </video>
-            </figure>
-            <div class="portfolio-card__body">
-              <p class="portfolio-card__description">4х комнатная квартира Квартал Мылзавод</p>
-              <a class="btn btn--primary portfolio-card__button" href="project-02.html">Подробнее</a>
-            </div>
-          </article>
-          <article class="portfolio-card" role="listitem">
-            <figure class="portfolio-card__media">
-              <video class="portfolio-card__video portfolio-card__image" width="744" height="1024" autoplay loop muted playsinline preload="metadata" poster="assets/project-03.webp">
-                <source src="assets/Logic-Led_Spring_Renewal_version_1.mp4" type="video/mp4">
-              </video>
-            </figure>
-            <div class="portfolio-card__body">
-              <p class="portfolio-card__description">4х комнатная на Депутатской</p>
-              <a class="btn btn--primary portfolio-card__button" href="project-03.html">Подробнее</a>
-            </div>
-          </article>
+        <div class="portfolio-projects" role="group" aria-labelledby="portfolio-title">
+          <div class="portfolio-grid" id="portfolio-projects-track" role="list" aria-label="Карточки проектов" tabindex="0" data-lenis-prevent-touch>
+            <article class="portfolio-card" role="listitem">
+              <figure class="portfolio-card__media">
+                <video class="portfolio-card__video portfolio-card__image" width="800" height="600" loop muted playsinline preload="none" poster="assets/project-05.webp" aria-hidden="true">
+                  <source src="assets/project-05-preview.mp4" type="video/mp4">
+                </video>
+              </figure>
+              <div class="portfolio-card__body">
+                <p class="portfolio-card__description">Двухкомнатная ЖК Николаевский парк</p>
+                <a class="btn btn--primary portfolio-card__button" href="project-05.html" aria-label="Подробнее: Двухкомнатная ЖК Николаевский парк">Подробнее</a>
+              </div>
+            </article>
+            <article class="portfolio-card" role="listitem">
+              <figure class="portfolio-card__media">
+                <video class="portfolio-card__video portfolio-card__image" width="800" height="600" loop muted playsinline preload="none" poster="assets/project-04.webp" aria-hidden="true">
+                  <source src="assets/project-04-preview.mp4" type="video/mp4">
+                </video>
+              </figure>
+              <div class="portfolio-card__body">
+                <p class="portfolio-card__description">Однокомнатная ЖК Пшеница</p>
+                <a class="btn btn--primary portfolio-card__button" href="project-04.html" aria-label="Подробнее: Однокомнатная ЖК Пшеница">Подробнее</a>
+              </div>
+            </article>
+            <article class="portfolio-card" role="listitem">
+              <figure class="portfolio-card__media">
+                <video class="portfolio-card__video portfolio-card__image" width="960" height="768" loop muted playsinline preload="none" aria-hidden="true" poster="assets/project-01.webp">
+                  <source src="assets/Adaptive_Living_Solutions_version_1.mp4" type="video/mp4">
+                </video>
+              </figure>
+              <div class="portfolio-card__body">
+                <p class="portfolio-card__description">3х комнатная квартира Квартал Мылзавод</p>
+                <a class="btn btn--primary portfolio-card__button" href="project-01.html">Подробнее</a>
+              </div>
+            </article>
+            <article class="portfolio-card" role="listitem">
+              <figure class="portfolio-card__media">
+                <video class="portfolio-card__video portfolio-card__image" width="954" height="768" loop muted playsinline preload="none" aria-hidden="true" poster="assets/project-02.webp">
+                  <source src="assets/Generisanje_animiranog_videa.mp4" type="video/mp4">
+                </video>
+              </figure>
+              <div class="portfolio-card__body">
+                <p class="portfolio-card__description">4х комнатная квартира Квартал Мылзавод</p>
+                <a class="btn btn--primary portfolio-card__button" href="project-02.html">Подробнее</a>
+              </div>
+            </article>
+            <article class="portfolio-card" role="listitem">
+              <figure class="portfolio-card__media">
+                <video class="portfolio-card__video portfolio-card__image" width="744" height="1024" loop muted playsinline preload="none" aria-hidden="true" poster="assets/project-03.webp">
+                  <source src="assets/Logic-Led_Spring_Renewal_version_1.mp4" type="video/mp4">
+                </video>
+              </figure>
+              <div class="portfolio-card__body">
+                <p class="portfolio-card__description">4х комнатная на Депутатской</p>
+                <a class="btn btn--primary portfolio-card__button" href="project-03.html">Подробнее</a>
+              </div>
+            </article>
+          </div>
+          <div class="portfolio-projects__controls" hidden>
+            <button type="button" class="portfolio-projects__arrow" data-projects-prev aria-label="Предыдущий проект" aria-controls="portfolio-projects-track"><span aria-hidden="true">←</span></button>
+            <button type="button" class="portfolio-projects__arrow" data-projects-next aria-label="Следующий проект" aria-controls="portfolio-projects-track"><span aria-hidden="true">→</span></button>
+          </div>
         </div>
 
         <h3 id="portfolio-carousel-title" class="portfolio-carousel__title">Пример готового проекта</h3>
@@ -611,6 +639,7 @@
   <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js" integrity="sha384-eD5ubmuCcvTdCADWuSchJYE7wcj2nzNr0itbrh6w/KJyBiltSZ8w3VFRBSWu5YQ8" crossorigin="anonymous" defer></script>
   <script src="js/script.min.js" defer></script>
   <script src="js/lead-analytics.js" defer></script>
+  <script src="js/portfolio-projects.js" defer></script>
 </body>
 
 </html>

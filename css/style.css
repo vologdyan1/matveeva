@@ -1152,6 +1152,64 @@ h3 {
   color: var(--text-muted);
 }
 
+.portfolio-projects .portfolio-grid {
+  --projects-gap: 1.5rem;
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  gap: var(--projects-gap);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  padding-block: 0.25rem;
+}
+
+.portfolio-projects .portfolio-grid::-webkit-scrollbar { display: none; }
+.portfolio-projects .portfolio-card { scroll-snap-align: start; }
+
+@media (min-width: 600px) {
+  .portfolio-projects .portfolio-grid {
+    grid-auto-columns: calc((100% - var(--projects-gap)) / 2);
+  }
+}
+
+@media (min-width: 900px) {
+  .portfolio-projects .portfolio-grid {
+    grid-auto-columns: calc((100% - 2 * var(--projects-gap)) / 3);
+  }
+}
+
+.portfolio-projects__controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.portfolio-projects__controls[hidden] { display: none; }
+
+.portfolio-projects__arrow {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  box-shadow: var(--shadow-sm);
+  font: 1.2rem/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.portfolio-projects__arrow:not([aria-disabled="true"]):hover { box-shadow: var(--shadow-md); }
+.portfolio-projects__arrow:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.portfolio-projects__arrow[aria-disabled="true"] { opacity: 0.4; cursor: default; }
+
 /* ===== About (О дизайнере) ===== */
 .about .section__title {
   margin-bottom: 1.25rem;
